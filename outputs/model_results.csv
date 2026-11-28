@@ -1,0 +1,6 @@
+model,best_params,cv_f1,accuracy,precision,recall,f1
+Constant baseline,-,,0.7669,0.0,0.0,0.0
+Logistic Regression,{'C': 0.1},0.5038,0.6815,0.3926,0.6702,0.4952
+KNN,{'n_neighbors': 5},0.3261,0.7553,0.4589,0.2775,0.3458
+Decision Tree,{'max_depth': 3},0.4784,0.5991,0.3403,0.767,0.4714
+Random Forest,"{'max_depth': 10, 'n_estimators': 100}",0.5052,0.6907,0.4022,0.6728,0.5034
