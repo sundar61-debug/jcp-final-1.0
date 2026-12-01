@@ -262,4 +262,19 @@ elif page == "Recommendations":
         f"- Apps with heavy **{worst['theme']}** complaints have the largest rating gap "
         f"({worst['rating gap (heavy vs light mentions)']:+.2f} stars)."
     )
-    st.write("- Add your own recommendations here after reviewing the charts with your team.")
+    if worst["rating gap (heavy vs light mentions)"] < 0:
+        st.write(
+            f"- **Recommendation: fix {worst['theme']} first.** Apps with heavy "
+            f"{worst['theme']} complaints are rated "
+            f"{abs(worst['rating gap (heavy vs light mentions)']):.2f} stars lower than apps "
+            f"with light complaints, and {worst['mentioned in negative reviews']:.0%} of "
+            "negative reviews mention it. Reducing these complaints is the most likely way "
+            "to lift ratings."
+        )
+    if top["theme"] != worst["theme"] and top["rating gap (heavy vs light mentions)"] >= 0:
+        st.write(
+            f"- **{top['theme'].title()}** is the most common complaint, but apps with heavy "
+            f"{top['theme']} complaints are not rated lower "
+            f"({top['rating gap (heavy vs light mentions)']:+.2f} stars), so it ranks below "
+            "the fix above."
+        )
