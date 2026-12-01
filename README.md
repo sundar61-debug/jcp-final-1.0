@@ -7,7 +7,7 @@ Which app characteristics and customer complaints are most associated with low G
 [Google Play Store Apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps) (Kaggle). One row in the app table is one app; one row in the review table is one user review. Snapshot from August 2018.
 
 ## Live dashboard
-<paste Streamlit Community Cloud link here>
+<https://jcp-final-10-uf4xnzbr6ajqstwes9jb6d.streamlit.app/>
 
 ## Approach
 1. Clean and merge app and review data (pandas)
